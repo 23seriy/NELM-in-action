@@ -16,7 +16,7 @@ Hands-on demo of **Nelm** — the modern Helm 4 alternative — on a local Minik
 
 ```
 apps/                  # Application source code
-  scores-api/          # NBA Scores API (Flask, Python 3.12)
+  scores-api/          # NBA Scores API (Flask, Python 3.15)
     app.py             # v1: basic scores, v2: + play-by-play (env toggle)
 charts/                # Helm charts (standard format, Nelm-compatible)
   scores-api/
